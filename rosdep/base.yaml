@@ -2340,6 +2340,12 @@ kate:
   gentoo: [kde-apps/kate]
   nixos: [plasma5Packages.kate]
   ubuntu: [kate]
+kcov:
+  debian:
+    stretch: [kcov]
+  ubuntu:
+    '*': [kcov]
+    bionic: null
 kgraphviewer:
   arch: [kgraphviewer]
   debian: [kgraphviewer]
