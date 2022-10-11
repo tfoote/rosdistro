@@ -32,11 +32,7 @@ hoe:
 jekyll:
   debian: [jekyll]
   gentoo: [www-apps/jekyll]
-  ubuntu:
-    precise:
-      gem:
-        depends: [ruby1.9.3]
-        packages: [jekyll]
+  ubuntu: [jekyll]
 metaruby:
   debian:
     gem: [metaruby]
