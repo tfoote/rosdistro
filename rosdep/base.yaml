@@ -306,6 +306,15 @@ bazaar:
   nixos: [breezy]
   opensuse: [bzr]
   ubuntu: [bzr]
+bazel-bootstrap:
+  debian:
+  '*': [bazel-bootstrap]
+  stretch: null
+  buster: null
+  ubuntu:
+  '*': [bazel-bootstrap]
+  bionic: null
+  focal: null
 beep:
   arch: [beep]
   debian: [beep]
