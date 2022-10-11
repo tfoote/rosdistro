@@ -1113,6 +1113,9 @@ fmt:
   nixos: [fmt]
   rhel: [fmt-devel]
   ubuntu: [libfmt-dev]
+fonts-dejavu-extra:
+  debian: [fonts-dejavu-extra]
+  ubuntu: [fonts-dejavu-extra]
 fonts-noto:
   alpine: [font-noto]
   arch: [noto-fonts]
