@@ -3946,6 +3946,9 @@ libjaxp1.3-java:
     vivid: [libjaxp1.3-java]
     wily: [libjaxp1.3-java]
     xenial: [libjaxp1.3-java]
+libjchart2d-java:
+  debian: [libjchart2d-java]
+  ubuntu: [libjchart2d-java]
 libjpeg:
   arch: [libjpeg-turbo]
   debian: [libjpeg-dev]
