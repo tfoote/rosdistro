@@ -6528,6 +6528,9 @@ nmap:
   gentoo: [net-analyzer/nmap]
   nixos: [nmap]
   ubuntu: [nmap]
+node-uglify:
+  debian: [node-uglify]
+  ubuntu: [node-uglify]
 nodejs:
   debian: [nodejs]
   fedora: [nodejs]
