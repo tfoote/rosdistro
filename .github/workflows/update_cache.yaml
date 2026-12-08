@@ -1,0 +1,40 @@
+---
+name: Build and publish rosdistro cache
+
+# this is fine since gha runs with yaml 1.2
+on:  # yamllint disable-line rule:truthy
+  push:
+    branches: ['master']
+  schedule:
+  - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      preclean:
+        description: 'Rebuild cache from scratch'
+        type: boolean
+        default: false
+
+concurrency:
+  group: rosdistro-cache-pipeline-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    permissions:
+      contents: read
+    uses: ros-infrastructure/rosdistro/.github/workflows/build_cache.yaml@extended_cache_refactor
+    with:
+      index: index-v4.yaml
+      distros: 'humble jazzy lyrical rolling'
+      include-index: false
+      preclean: ${{ inputs.preclean || false }}
+
+  publish:
+    needs: [build]
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ros-infrastructure/rosdistro/.github/workflows/publish_cache_pages.yaml@extended_cache_refactor
+    with:
+      artifact-name: ${{ needs.build.outputs.artifact-name }}

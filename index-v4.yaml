@@ -56,6 +56,7 @@ distributions:
     distribution_cache: http://repo.ros2.org/rosdistro_cache/humble-cache.yaml.gz
     distribution_status: active
     distribution_type: ros2
+    extended_distribution_cache: https://tfoote.github.io/rosdistro/humble-extended-cache.json.zst
     python_version: 3
   hydro:
     distribution: [hydro/distribution.yaml]
@@ -86,6 +87,7 @@ distributions:
     distribution_cache: http://repo.ros2.org/rosdistro_cache/jazzy-cache.yaml.gz
     distribution_status: active
     distribution_type: ros2
+    extended_distribution_cache: https://tfoote.github.io/rosdistro/jazzy-extended-cache.json.zst
     python_version: 3
   kilted:
     distribution: [kilted/distribution.yaml]
@@ -110,6 +112,7 @@ distributions:
     distribution_cache: http://repo.ros2.org/rosdistro_cache/lyrical-cache.yaml.gz
     distribution_status: active
     distribution_type: ros2
+    extended_distribution_cache: https://tfoote.github.io/rosdistro/lyrical-extended-cache.json.zst
     python_version: 3
   melodic:
     distribution: [melodic/distribution.yaml]
@@ -128,6 +131,7 @@ distributions:
     distribution_cache: http://repo.ros2.org/rosdistro_cache/rolling-cache.yaml.gz
     distribution_status: rolling
     distribution_type: ros2
+    extended_distribution_cache: https://tfoote.github.io/rosdistro/rolling-extended-cache.json.zst
     python_version: 3
 type: index
 version: 4
