@@ -6,7 +6,7 @@ on:  # yamllint disable-line rule:truthy
   push:
     branches: ['master']
   schedule:
-  - cron: '17 * * * *'
+  - cron: '27 * * * *'
   workflow_dispatch:
     inputs:
       preclean:
