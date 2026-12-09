@@ -25,7 +25,6 @@ jobs:
     uses: ros-infrastructure/rosdistro/.github/workflows/build_cache.yaml@extended_cache_refactor
     with:
       index: index-v4.yaml
-      distros: 'humble jazzy lyrical rolling'
       include-index: false
       preclean: ${{ inputs.preclean || false }}
 
