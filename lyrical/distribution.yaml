@@ -946,7 +946,7 @@ repositories:
       tags:
         release: release/lyrical/{package}/{version}
       url: https://github.com/ros2-gbp/behaviortree_cpp_v4-release.git
-      version: 4.11.1-1
+      version: 4.11.2-1
     source:
       type: git
       url: https://github.com/BehaviorTree/BehaviorTree.CPP.git
@@ -1715,7 +1715,7 @@ repositories:
       tags:
         release: release/lyrical/{package}/{version}
       url: https://github.com/DataspeedInc-release/dbw_ros-release.git
-      version: 2.4.0-1
+      version: 2.4.4-1
     source:
       type: git
       url: https://bitbucket.org/dataspeedinc/dbw_ros.git
@@ -2236,6 +2236,63 @@ repositories:
       url: https://github.com/stack-of-tasks/eiquadprog.git
       version: devel
     status: maintained
+  etsi_its_messages:
+    doc:
+      type: git
+      url: https://github.com/ika-rwth-aachen/etsi_its_messages.git
+      version: main
+    release:
+      packages:
+      - etsi_its_cam_coding
+      - etsi_its_cam_conversion
+      - etsi_its_cam_msgs
+      - etsi_its_cam_ts_coding
+      - etsi_its_cam_ts_conversion
+      - etsi_its_cam_ts_msgs
+      - etsi_its_coding
+      - etsi_its_conversion
+      - etsi_its_conversion_srvs
+      - etsi_its_cpm_ts_coding
+      - etsi_its_cpm_ts_conversion
+      - etsi_its_cpm_ts_msgs
+      - etsi_its_denm_coding
+      - etsi_its_denm_conversion
+      - etsi_its_denm_msgs
+      - etsi_its_denm_ts_coding
+      - etsi_its_denm_ts_conversion
+      - etsi_its_denm_ts_msgs
+      - etsi_its_ivim_ts_coding
+      - etsi_its_ivim_ts_conversion
+      - etsi_its_ivim_ts_msgs
+      - etsi_its_mapem_ts_coding
+      - etsi_its_mapem_ts_conversion
+      - etsi_its_mapem_ts_msgs
+      - etsi_its_mcm_uulm_coding
+      - etsi_its_mcm_uulm_conversion
+      - etsi_its_mcm_uulm_msgs
+      - etsi_its_messages
+      - etsi_its_msgs
+      - etsi_its_msgs_utils
+      - etsi_its_primitives_conversion
+      - etsi_its_rtcmem_ts_coding
+      - etsi_its_rtcmem_ts_conversion
+      - etsi_its_rtcmem_ts_msgs
+      - etsi_its_rviz_plugins
+      - etsi_its_spatem_ts_coding
+      - etsi_its_spatem_ts_conversion
+      - etsi_its_spatem_ts_msgs
+      - etsi_its_vam_ts_coding
+      - etsi_its_vam_ts_conversion
+      - etsi_its_vam_ts_msgs
+      tags:
+        release: release/lyrical/{package}/{version}
+      url: https://github.com/ros2-gbp/etsi_its_messages-release.git
+      version: 3.6.0-1
+    source:
+      type: git
+      url: https://github.com/ika-rwth-aachen/etsi_its_messages.git
+      version: main
+    status: maintained
   event_camera_codecs:
     doc:
       type: git
@@ -2438,7 +2495,7 @@ repositories:
       tags:
         release: release/lyrical/{package}/{version}
       url: https://github.com/ros2-gbp/fastdds-release.git
-      version: 3.6.3-1
+      version: 3.6.3-2
     source:
       test_commits: true
       test_pull_requests: false
@@ -2446,6 +2503,16 @@ repositories:
       url: https://github.com/eProsima/Fast-DDS.git
       version: 3.6.x
     status: maintained
+  fastdds_transport_viz:
+    doc:
+      type: git
+      url: https://github.com/atinfinity/fastdds_transport_viz.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/atinfinity/fastdds_transport_viz.git
+      version: main
+    status: developed
   feetech_ros2_driver:
     release:
       tags:
@@ -7486,17 +7553,17 @@ repositories:
     doc:
       type: git
       url: https://github.com/StefanFabian/qml_ros2_plugin.git
-      version: master
+      version: lyrical
     release:
       tags:
         release: release/lyrical/{package}/{version}
       url: https://github.com/ros2-gbp/qml_ros2_plugin-release.git
-      version: 3.26.30-3
+      version: 4.26.120-1
     source:
       type: git
       url: https://github.com/StefanFabian/qml_ros2_plugin.git
-      version: master
-    status: developed
+      version: lyrical
+    status: maintained
   qpoases_vendor:
     release:
       tags:
@@ -10636,7 +10703,7 @@ repositories:
       tags:
         release: release/lyrical/{package}/{version}
       url: https://github.com/ros2-gbp/septentrio_gnss_driver_ros2-release.git
-      version: 1.5.0-1
+      version: 1.5.1-1
     source:
       test_pull_requests: true
       type: git
@@ -10799,7 +10866,7 @@ repositories:
       tags:
         release: release/lyrical/{package}/{version}
       url: https://github.com/ros2-gbp/simple_grasping-release.git
-      version: 0.6.0-3
+      version: 0.6.1-1
     source:
       type: git
       url: https://github.com/mikeferguson/simple_grasping.git
